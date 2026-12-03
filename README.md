@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Shahariar%20Zaman&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Android%20Developer%20%7C%20Privacy%20%26%20Security%20Tools&descAlignY=56&descSize=18" alt="Shahariar Zaman">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Shahariar%20Zaman&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Android%20Developer%20%7C%20Privacy%20and%20Security%20Tools&descAlignY=56&descSize=18" alt="Shahariar Zaman">
 </p>
 
 <br>
@@ -89,8 +89,8 @@ val shahariar = Developer(
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=shahariarzamandev&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" height="170">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shahariarzamandev&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="170">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=shahariarzamandev&theme=tokyonight" alt="GitHub Stats" height="170">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=shahariarzamandev&theme=tokyonight" alt="Top Languages" height="170">
 </p>
 
 <p align="center">
